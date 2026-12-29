@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="docs/images/hero.svg" alt="dbi-edge-firmware" width="100%">
-</p>
-
-<p align="center"><img alt="ESP32 · ESP-IDF" src="https://img.shields.io/badge/ESP32%20·%20ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white"> <img alt="C" src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white"> <img alt="Web UI nhúng" src="https://img.shields.io/badge/Web%20UI%20nhúng-0B1F4B?style=for-the-badge"> <img alt="OTA · MQTT · Modbus" src="https://img.shields.io/badge/OTA%20·%20MQTT%20·%20Modbus-F59E0B?style=for-the-badge"></p>
-
----
-
 # DBI.Gateway (ESP32)
 
 **Firmware gateway công nghiệp chạy trên ESP32: cầu nối serial, Modbus TCP/RTU, đọc PLC đa hãng và gửi dữ liệu qua webhook/API/MQTT — tất cả từ một trang web nhúng trong firmware.**
