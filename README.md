@@ -12,6 +12,20 @@
 
 DBI.Gateway viết bằng C trên ESP-IDF v5.5.2, mặc định cho bo **LilyGO T-RSC3 V1.2** (ESP32-C3). Web server và giao diện tiếng Việt nằm ngay trong flash: không cần Internet, máy chủ ngoài hay ứng dụng điện thoại. Firmware hỗ trợ nhiều mẫu phần cứng qua cấu hình YAML, gồm ESP32, ESP32-C3, ESP32-S3, Ethernet W5500 và các chân DI/DO.
 
+## Giao diện quản trị
+
+<p align="center"><img src="docs/images/edge-firmware-overview.webp" alt="Trang tổng quan DBI.Gateway trên bo" width="100%"></p>
+
+<p align="center"><em>Trang tổng quan DBI.Gateway trên bo</em></p>
+
+<p align="center"><img src="docs/images/edge-firmware-devices.webp" alt="Quét và cấu hình thiết bị PLC" width="100%"></p>
+
+<p align="center"><em>Quét và cấu hình thiết bị PLC</em></p>
+
+<p align="center"><img src="docs/images/edge-firmware-serial.webp" alt="Cấu hình cổng nối tiếp RS232/RS485" width="100%"></p>
+
+<p align="center"><em>Cấu hình cổng nối tiếp RS232/RS485</em></p>
+
 ## Tính năng nổi bật
 
 ### Giao diện quản trị nhúng
